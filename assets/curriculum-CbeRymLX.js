@@ -1,0 +1,1 @@
+var e={units:[{number:1,title:`Data and representation`,topics:[{id:`1.1`,title:`Representing information`}]},{number:2,title:`Algorithms and programming`,topics:[{id:`2.1`,title:`Solving problems with code`}]}]};export{e as default};

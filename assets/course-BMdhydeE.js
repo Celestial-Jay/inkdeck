@@ -1,0 +1,1 @@
+var e={categories:{concept:`Concepts`,structure:`Data structures`,technique:`Techniques`},termLabel:`Concepts`,unitLabel:`Unit`,questionStyles:[`definition`,`clue`,`significance`],idPrefix:`apcsp-demo`,termTargets:{1:{min:3,max:3},2:{min:3,max:3}}};export{e as default};
